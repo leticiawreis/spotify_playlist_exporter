@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.spotify_cache*
+startup_error.log
+build/
+dist/
+*.spec
